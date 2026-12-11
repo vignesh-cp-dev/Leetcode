@@ -16,6 +16,7 @@ Saving leetcode solved solutions all types or approach
 | [0057-insert-interval](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0090-subsets-ii) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0136-single-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0137-single-number-ii) |
 | [0216-combination-sum-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0216-combination-sum-iii) |
@@ -62,6 +63,7 @@ Saving leetcode solved solutions all types or approach
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0424-longest-repeating-character-replacement](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -192,6 +194,7 @@ Saving leetcode solved solutions all types or approach
 ## Divide and Conquer
 |  |
 | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0191-number-of-1-bits](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Greedy
 |  |
@@ -244,6 +247,7 @@ Saving leetcode solved solutions all types or approach
 | [0101-symmetric-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
@@ -272,6 +276,7 @@ Saving leetcode solved solutions all types or approach
 | [0101-symmetric-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
