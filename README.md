@@ -52,6 +52,7 @@ Saving leetcode solved solutions all types or approach
 | [0136-single-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0191-number-of-1-bits) |
+| [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0260-single-number-iii) |
 | [0461-hamming-distance](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0461-hamming-distance) |
@@ -94,6 +95,7 @@ Saving leetcode solved solutions all types or approach
 ## Binary Search
 |  |
 | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
@@ -244,6 +246,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0543-diameter-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -271,6 +274,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0543-diameter-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
