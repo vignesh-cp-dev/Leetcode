@@ -15,17 +15,16 @@
  */
 import java.util.*;
 class Solution {
+    public int maxvalue=Integer.MIN_VALUE;
     public int maxPathSum(TreeNode root) {
-    int[] maxvalue=new int[1];
-    maxvalue[0]=Integer.MIN_VALUE;
-    helper(root,maxvalue);
-    return maxvalue[0];
+    helper(root);
+    return maxvalue;
     }
-    public int helper(TreeNode root,int maxvalue[]){
+    public int helper(TreeNode root){
         if(root==null) return 0;
-        int left=Math.max(0,helper(root.left,maxvalue));
-        int right=Math.max(0,helper(root.right,maxvalue));
-        maxvalue[0]=Math.max(maxvalue[0],left+right+root.val);
+        int left=Math.max(0,helper(root.left));
+        int right=Math.max(0,helper(root.right));
+        maxvalue=Math.max(maxvalue,left+right+root.val);
         return root.val+Math.max(left,right);
 
     }
