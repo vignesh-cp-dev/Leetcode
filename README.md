@@ -176,6 +176,7 @@ Saving leetcode solved solutions all types or approach
 | [0042-trapping-rain-water](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0055-jump-game) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0678-valid-parenthesis-string) |
 ## Data Stream
@@ -249,6 +250,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -260,6 +262,7 @@ Saving leetcode solved solutions all types or approach
 | [0101-symmetric-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0543-diameter-of-binary-tree) |
@@ -280,6 +283,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -287,6 +291,7 @@ Saving leetcode solved solutions all types or approach
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Lifting
 |  |
