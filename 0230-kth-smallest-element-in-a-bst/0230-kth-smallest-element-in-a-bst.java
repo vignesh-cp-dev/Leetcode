@@ -15,15 +15,21 @@
  */
 import java.util.*;
 class Solution {
-    ArrayList<Integer> list=new ArrayList<>();
-    public void helper(TreeNode root){
-    if(root==null) return;
-    helper(root.left);
-    list.add(root.val);
-    helper(root.right);
+    // ArrayList<Integer> list=new ArrayList<>();
+    int count=0,ans=-1;
+    public void helper(TreeNode root,int k){
+    if(root==null || count>=k) return;
+    helper(root.left,k);
+    count++;
+    if(count==k){
+        ans=root.val;
+        return;
+    }
+    // list.add(root.val);
+    helper(root.right,k);
     }
     public int kthSmallest(TreeNode root, int k) {
-    helper(root);
-    return list.get(k-1);
+    helper(root,k);
+    return ans;
     }
 }
