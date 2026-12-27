@@ -19,6 +19,7 @@ Saving leetcode solved solutions all types or approach
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0136-single-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0137-single-number-ii) |
+| [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0260-single-number-iii) |
@@ -276,6 +277,7 @@ Saving leetcode solved solutions all types or approach
 | [0110-balanced-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -289,6 +291,7 @@ Saving leetcode solved solutions all types or approach
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0547-number-of-provinces) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 ## Binary Tree
@@ -340,6 +343,7 @@ Saving leetcode solved solutions all types or approach
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
@@ -348,5 +352,6 @@ Saving leetcode solved solutions all types or approach
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
