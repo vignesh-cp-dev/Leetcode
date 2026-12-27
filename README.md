@@ -30,6 +30,7 @@ Saving leetcode solved solutions all types or approach
 | [0904-fruit-into-baskets](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -289,6 +290,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0547-number-of-provinces](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0547-number-of-provinces) |
+| [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
 | ------- |
@@ -343,4 +345,8 @@ Saving leetcode solved solutions all types or approach
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0547-number-of-provinces) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
