@@ -26,6 +26,7 @@ Saving leetcode solved solutions all types or approach
 | [0435-non-overlapping-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0735-asteroid-collision](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -183,6 +184,7 @@ Saving leetcode solved solutions all types or approach
 | [0055-jump-game](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0435-non-overlapping-intervals) |
+| [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0678-valid-parenthesis-string) |
 ## Data Stream
 |  |
@@ -292,6 +294,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0547-number-of-provinces) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 ## Binary Tree
@@ -353,5 +356,6 @@ Saving leetcode solved solutions all types or approach
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
