@@ -182,6 +182,7 @@ Saving leetcode solved solutions all types or approach
 | [0042-trapping-rain-water](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0435-non-overlapping-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0509-fibonacci-number) |
@@ -195,6 +196,7 @@ Saving leetcode solved solutions all types or approach
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0029-divide-two-integers) |
+| [0070-climbing-stairs](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
@@ -364,5 +366,6 @@ Saving leetcode solved solutions all types or approach
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
