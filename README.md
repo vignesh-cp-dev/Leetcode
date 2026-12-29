@@ -34,6 +34,7 @@ Saving leetcode solved solutions all types or approach
 | [0860-lemonade-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -195,6 +196,7 @@ Saving leetcode solved solutions all types or approach
 | [0509-fibonacci-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0931-minimum-falling-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 ## Data Stream
 |  |
 | ------- |
@@ -371,6 +373,7 @@ Saving leetcode solved solutions all types or approach
 | [0063-unique-paths-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
+| [0931-minimum-falling-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
 ## Memoization
 |  |
