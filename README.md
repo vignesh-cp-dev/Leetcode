@@ -15,6 +15,7 @@ Saving leetcode solved solutions all types or approach
 | [0056-merge-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -188,6 +189,7 @@ Saving leetcode solved solutions all types or approach
 | [0055-jump-game](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0198-house-robber) |
@@ -371,6 +373,7 @@ Saving leetcode solved solutions all types or approach
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0931-minimum-falling-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0931-minimum-falling-path-sum) |
