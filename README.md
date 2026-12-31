@@ -30,6 +30,7 @@ Saving leetcode solved solutions all types or approach
 | [0216-combination-sum-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0260-single-number-iii) |
+| [0322-coin-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -200,6 +201,7 @@ Saving leetcode solved solutions all types or approach
 | [0124-binary-tree-maximum-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
@@ -318,6 +320,7 @@ Saving leetcode solved solutions all types or approach
 | [0104-maximum-depth-of-binary-tree](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0547-number-of-provinces) |
 | [0994-rotting-oranges](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0994-rotting-oranges) |
@@ -394,4 +397,12 @@ Saving leetcode solved solutions all types or approach
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
