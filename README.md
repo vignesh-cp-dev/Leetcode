@@ -91,6 +91,7 @@ Saving leetcode solved solutions all types or approach
 | [0020-valid-parentheses](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0020-valid-parentheses) |
 | [0424-longest-repeating-character-replacement](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [1143-longest-common-subsequence](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Algorithm X
 |  |
@@ -210,6 +211,7 @@ Saving leetcode solved solutions all types or approach
 | [0542-01-matrix](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0931-minimum-falling-path-sum](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0931-minimum-falling-path-sum) |
+| [1143-longest-common-subsequence](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Data Stream
 |  |
 | ------- |
@@ -412,4 +414,8 @@ Saving leetcode solved solutions all types or approach
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/vignesh-cp-dev/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/vignesh-cp-dev/Leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
